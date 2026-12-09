@@ -119,8 +119,8 @@ I'm a software engineer based in **Addis Ababa, Ethiopia**, building products ac
 
   <br/><br/>
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tise-genene&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=e2e8f0" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tise-genene&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=e2e8f0" alt="Top languages"/>
+  <img width="430" src="https://raw.githubusercontent.com/tise-genene/tise-genene/output/github-stats.svg" alt="GitHub stats"/>
+  <img width="430" src="https://raw.githubusercontent.com/tise-genene/tise-genene/output/top-langs.svg" alt="Top languages"/>
 </div>
 
 <br/>
