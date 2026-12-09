@@ -2,54 +2,34 @@
 
 <img src="./assets/hero.svg" alt="Genene Tise - Software Engineer, Full-Stack Developer, AI Builder" width="100%"/>
 
-<br/>
-
-**I build useful software, from backend systems and web products to AI-powered applications.**
-
-<br/>
-
 <a href="https://gtportf.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-gtportf.vercel.app-a78bfa?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/genene-tise-253037234/"><img src="https://img.shields.io/badge/LinkedIn-Genene_Tise-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn"/></a>
 <a href="https://github.com/tise-genene"><img src="https://img.shields.io/badge/GitHub-tise--genene-f472b6?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GitHub"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=tise-genene&label=Profile+views&color=a78bfa&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=tise-genene&label=Views&color=a78bfa&style=for-the-badge&labelColor=0f172a" alt="Profile views"/>
 
 </div>
 
-<br/>
-
-## 👋 About
-
-I'm a software engineer based in **Addis Ababa, Ethiopia**, building products across web, mobile and AI. I pick tools according to the problem rather than forcing every problem into one stack.
-
-<br/>
-
-## 🧰 Toolkit
+## <img src="./assets/icons/stack.svg" width="18" height="18" align="absmiddle" alt=""/> Stack
 
 <div align="center">
   <img src="./assets/stack.svg" alt="Tech stack: TypeScript, JavaScript, Python, Java, SQL, React, Next.js, Tailwind CSS, Node.js, FastAPI, React Native, Expo, Flutter, PostgreSQL, Supabase, Docker, RAG, LLMs" width="100%"/>
 </div>
 
-<br/>
-
-## 🚀 Selected work
+## <img src="./assets/icons/work.svg" width="18" height="18" align="absmiddle" alt=""/> Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tise-genene/eaglespathway">🦅 Eagle Pathway</a></h3>
-      An education platform with a web admin dashboard and an Android-first mobile app connecting students, tutors, and education services.
-      <br/><br/>
+      <a href="https://github.com/tise-genene/eaglespathway"><img src="./assets/icons/eagle-pathway.svg" width="16" height="16" align="absmiddle" alt=""/> <b>Eagle Pathway</b></a><br/>
+      Education platform with a web admin dashboard and Android-first mobile app.<br/><br/>
       <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/Expo-0f172a?style=flat-square&logo=expo&logoColor=white" alt="Expo"/>
-      <img src="https://img.shields.io/badge/React_Native-0f172a?style=flat-square&logo=react&logoColor=61dafb" alt="React Native"/>
       <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3ecf8e" alt="Supabase"/>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tise-genene/verifyreceipt">🧾 VerifyReceipt</a></h3>
-      Receipt-verification product with a mobile client and a backend API.
-      <br/><br/>
+      <a href="https://github.com/tise-genene/verifyreceipt"><img src="./assets/icons/verify-receipt.svg" width="16" height="16" align="absmiddle" alt=""/> <b>VerifyReceipt</b></a><br/>
+      Receipt-verification mobile client and FastAPI backend.<br/><br/>
       <img src="https://img.shields.io/badge/Flutter-0f172a?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter"/>
       <img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"/>
       <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=ffd43b" alt="Python"/>
@@ -57,18 +37,16 @@ I'm a software engineer based in **Addis Ababa, Ethiopia**, building products ac
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tise-genene/Unmail">📬 Unmail</a></h3>
-      A Gmail-focused subscription manager exploring inbox scanning and one-click unsubscribe flows.
-      <br/><br/>
+      <a href="https://github.com/tise-genene/Unmail"><img src="./assets/icons/unmail.svg" width="16" height="16" align="absmiddle" alt=""/> <b>Unmail</b></a><br/>
+      Gmail subscription manager with inbox scanning and one-click unsubscribe.<br/><br/>
       <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169e1" alt="PostgreSQL"/>
       <img src="https://img.shields.io/badge/Prisma-0f172a?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
       <img src="https://img.shields.io/badge/Redis-0f172a?style=flat-square&logo=redis&logoColor=dc382d" alt="Redis"/>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/tise-genene/tutor-marketplace">🎓 Tutor Marketplace</a></h3>
-      A tutor–student marketplace concept with profiles, discovery, bookings, and platform workflows.
-      <br/><br/>
+      <a href="https://github.com/tise-genene/tutor-marketplace"><img src="./assets/icons/tutor-marketplace.svg" width="16" height="16" align="absmiddle" alt=""/> <b>Tutor Marketplace</b></a><br/>
+      Tutor–student marketplace with profiles, discovery, and bookings.<br/><br/>
       <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169e1" alt="PostgreSQL"/>
@@ -77,38 +55,14 @@ I'm a software engineer based in **Addis Ababa, Ethiopia**, building products ac
   </tr>
 </table>
 
-<br/>
+## <img src="./assets/icons/explore.svg" width="18" height="18" align="absmiddle" alt=""/> Explorations
 
-## 🧪 Engineering and AI explorations
+- <img src="./assets/icons/everything-os.svg" width="15" height="15" align="absmiddle" alt=""/> **[Everything-OS](https://github.com/tise-genene/Everything-OS)** — Approval-first personal knowledge and career workspace.
+- <img src="./assets/icons/chimera.svg" width="15" height="15" align="absmiddle" alt=""/> **[Project Chimera](https://github.com/tise-genene/project-chimera)** — Spec-driven agentic tooling and Java system design.
+- <img src="./assets/icons/rag.svg" width="15" height="15" align="absmiddle" alt=""/> **[RAG Assistant](https://github.com/tise-genene/rag-assistant)** — Document ingestion, vector search, and Q&A over custom docs.
+- <img src="./assets/icons/mentorship.svg" width="15" height="15" align="absmiddle" alt=""/> **[Dev Mentorship](https://github.com/tise-genene/dev-mentorship)** — Collaborative repo for practicing Git, PRs, and code review.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/tise-genene/Everything-OS">🧠 Everything-OS</a></b><br/>
-      An approval-first personal knowledge and career system built around traceable information and evidence-backed outputs.
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/tise-genene/project-chimera">🧬 Project Chimera</a></b><br/>
-      Specification-driven agentic infrastructure, test-governed development, and Java-based system design.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/tise-genene/rag-assistant">🔎 RAG Assistant</a></b><br/>
-      Document ingestion, embeddings, vector search, and question answering over a custom knowledge base.
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/tise-genene/dev-mentorship">🤝 Dev Mentorship</a></b><br/>
-      A collaborative learning space for practicing Git, issues, pull requests, and code review.
-    </td>
-  </tr>
-</table>
-
-<p align="center">For the fuller timeline and project details, see my <a href="https://gtportf.vercel.app/">portfolio</a>.</p>
-
-<br/>
-
-## 📊 GitHub activity
+## <img src="./assets/icons/activity.svg" width="18" height="18" align="absmiddle" alt=""/> Activity
 
 <div align="center">
   <picture>
@@ -117,20 +71,8 @@ I'm a software engineer based in **Addis Ababa, Ethiopia**, building products ac
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/tise-genene/tise-genene/output/github-snake-dark.svg" width="100%"/>
   </picture>
 
-  <br/><br/>
-
   <img width="430" src="https://raw.githubusercontent.com/tise-genene/tise-genene/output/github-stats.svg" alt="GitHub stats"/>
   <img width="430" src="https://raw.githubusercontent.com/tise-genene/tise-genene/output/top-langs.svg" alt="Top languages"/>
 </div>
 
-<br/>
-
-## 📫 Let's connect
-
-I'm interested in connecting with engineering teams, founders, and people building useful products. Open to meaningful remote and collaborative opportunities.
-
-- **Portfolio:** [gtportf.vercel.app](https://gtportf.vercel.app/)
-- **LinkedIn:** [Genene Tise](https://www.linkedin.com/in/genene-tise-253037234/)
-- **GitHub:** [@tise-genene](https://github.com/tise-genene)
-
-<img src="./assets/footer.svg" alt="Thanks for stopping by. Let's build something." width="100%"/>
+<img src="./assets/footer.svg" alt="Thanks for stopping by — let's build something." width="100%"/>
