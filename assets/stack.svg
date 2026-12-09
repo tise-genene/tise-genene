@@ -1,0 +1,53 @@
+<svg width="1000" height="130" viewBox="0 0 1000 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech stack: TypeScript, JavaScript, Python, Java, SQL, React, Next.js, Tailwind CSS, Node.js, FastAPI, React Native, Expo, Flutter, PostgreSQL, Supabase, Docker, RAG, LLMs">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.08" stop-color="#fff"/>
+      <stop offset="0.92" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1000" height="130" fill="url(#fg)"/></mask>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #e2e8f0; text-anchor: middle; }
+      .p { fill: #0f172a; stroke-opacity: 0.7; stroke-width: 1.5; }
+      .a { stroke: #22d3ee; } .b { stroke: #a78bfa; } .c { stroke: #f472b6; }
+    </style>
+
+    <g id="r1">
+      <rect class="p a" x="0" y="0" width="126" height="38" rx="19"/><text x="63" y="25">TypeScript</text>
+      <rect class="p b" x="140" y="0" width="126" height="38" rx="19"/><text x="203" y="25">JavaScript</text>
+      <rect class="p c" x="280" y="0" width="90" height="38" rx="19"/><text x="325" y="25">Python</text>
+      <rect class="p a" x="384" y="0" width="72" height="38" rx="19"/><text x="420" y="25">Java</text>
+      <rect class="p b" x="470" y="0" width="63" height="38" rx="19"/><text x="501.5" y="25">SQL</text>
+      <rect class="p c" x="547" y="0" width="81" height="38" rx="19"/><text x="587.5" y="25">React</text>
+      <rect class="p a" x="642" y="0" width="99" height="38" rx="19"/><text x="691.5" y="25">Next.js</text>
+      <rect class="p b" x="755" y="0" width="144" height="38" rx="19"/><text x="827" y="25">Tailwind CSS</text>
+    </g>
+    <g id="r2">
+      <rect class="p c" x="0" y="0" width="99" height="38" rx="19"/><text x="49.5" y="25">Node.js</text>
+      <rect class="p a" x="113" y="0" width="99" height="38" rx="19"/><text x="162.5" y="25">FastAPI</text>
+      <rect class="p b" x="226" y="0" width="144" height="38" rx="19"/><text x="298" y="25">React Native</text>
+      <rect class="p c" x="384" y="0" width="72" height="38" rx="19"/><text x="420" y="25">Expo</text>
+      <rect class="p a" x="470" y="0" width="99" height="38" rx="19"/><text x="519.5" y="25">Flutter</text>
+      <rect class="p b" x="583" y="0" width="126" height="38" rx="19"/><text x="646" y="25">PostgreSQL</text>
+      <rect class="p c" x="723" y="0" width="108" height="38" rx="19"/><text x="777" y="25">Supabase</text>
+      <rect class="p a" x="845" y="0" width="90" height="38" rx="19"/><text x="890" y="25">Docker</text>
+      <rect class="p b" x="949" y="0" width="63" height="38" rx="19"/><text x="980.5" y="25">RAG</text>
+      <rect class="p c" x="1026" y="0" width="72" height="38" rx="19"/><text x="1062" y="25">LLMs</text>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-913 0" dur="26s" repeatCount="indefinite"/>
+      <use href="#r1" x="0" y="12"/>
+      <use href="#r1" x="913" y="12"/>
+      <use href="#r1" x="1826" y="12"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="-1112 0" to="0 0" dur="32s" repeatCount="indefinite"/>
+      <use href="#r2" x="0" y="72"/>
+      <use href="#r2" x="1112" y="72"/>
+    </g>
+  </g>
+</svg>
