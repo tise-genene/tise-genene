@@ -1,0 +1,51 @@
+<svg width="430" height="185" viewBox="0 0 430 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="tise-genene Top Languages">
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <clipPath id="bar-clip"><rect x="0" y="0" width="382" height="10" rx="5"/></clipPath>
+    <style>
+      text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+      .ttl { font-size: 16px; font-weight: 700; fill: #a78bfa; }
+      .lang { font-size: 13px; font-weight: 600; fill: #e2e8f0; }
+      .pct { font-size: 12px; font-weight: 500; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="429" height="184" rx="10" fill="#0d1117" stroke="#a78bfa" stroke-opacity="0.28"/>
+  <text x="24" y="31" class="ttl">Most Used Languages</text>
+  <rect x="24" y="38" width="60" height="2" rx="1" fill="url(#acc)"/>
+  <g transform="translate(24, 54)" clip-path="url(#bar-clip)">
+    <rect x="0.00" y="0" width="114.22" height="10" fill="#f1e05a"/>
+    <rect x="114.22" y="0" width="101.41" height="10" fill="#4F5D95"/>
+    <rect x="215.64" y="0" width="92.96" height="10" fill="#3178c6"/>
+    <rect x="308.60" y="0" width="37.34" height="10" fill="#7355dd"/>
+    <rect x="345.94" y="0" width="25.77" height="10" fill="#663399"/>
+    <rect x="371.71" y="0" width="10.29" height="10" fill="#3572A5"/>
+  </g>
+  <g transform="translate(24, 90)">
+    <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+    <text x="16" y="0" class="lang">JavaScript <tspan class="pct">29.9%</tspan></text>
+  </g>
+  <g transform="translate(219, 90)">
+    <circle cx="5" cy="-4" r="5" fill="#4F5D95"/>
+    <text x="16" y="0" class="lang">PHP <tspan class="pct">26.5%</tspan></text>
+  </g>
+  <g transform="translate(24, 118)">
+    <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
+    <text x="16" y="0" class="lang">TypeScript <tspan class="pct">24.3%</tspan></text>
+  </g>
+  <g transform="translate(219, 118)">
+    <circle cx="5" cy="-4" r="5" fill="#7355dd"/>
+    <text x="16" y="0" class="lang">C# <tspan class="pct">9.8%</tspan></text>
+  </g>
+  <g transform="translate(24, 146)">
+    <circle cx="5" cy="-4" r="5" fill="#663399"/>
+    <text x="16" y="0" class="lang">CSS <tspan class="pct">6.7%</tspan></text>
+  </g>
+  <g transform="translate(219, 146)">
+    <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+    <text x="16" y="0" class="lang">Python <tspan class="pct">2.7%</tspan></text>
+  </g>
+</svg>
