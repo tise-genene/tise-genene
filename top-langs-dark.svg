@@ -1,0 +1,45 @@
+<svg width="430" height="175" viewBox="0 0 430 175" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="tise-genene Top Languages">
+  <defs>
+    <clipPath id="bar-clip"><rect x="0" y="0" width="390" height="8" rx="4"/></clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .ttl { font-size: 14px; font-weight: 600; fill: #e6edf3; }
+      .lang { font-size: 12px; font-weight: 600; fill: #e6edf3; }
+      .pct { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 400; fill: #8b949e; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="429" height="174" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="28" class="ttl">Languages</text>
+  <g transform="translate(20, 48)" clip-path="url(#bar-clip)">
+    <rect x="0.00" y="0" width="116.61" height="8" fill="#f1e05a"/>
+    <rect x="116.61" y="0" width="103.54" height="8" fill="#4F5D95"/>
+    <rect x="220.15" y="0" width="94.91" height="8" fill="#3178c6"/>
+    <rect x="315.06" y="0" width="38.12" height="8" fill="#7355dd"/>
+    <rect x="353.18" y="0" width="26.31" height="8" fill="#663399"/>
+    <rect x="379.49" y="0" width="10.51" height="8" fill="#3572A5"/>
+  </g>
+  <g transform="translate(20, 82)">
+    <circle cx="4" cy="-4" r="4" fill="#f1e05a"/>
+    <text x="14" y="0" class="lang">JavaScript <tspan class="pct">29.9%</tspan></text>
+  </g>
+  <g transform="translate(218, 82)">
+    <circle cx="4" cy="-4" r="4" fill="#4F5D95"/>
+    <text x="14" y="0" class="lang">PHP <tspan class="pct">26.5%</tspan></text>
+  </g>
+  <g transform="translate(20, 110)">
+    <circle cx="4" cy="-4" r="4" fill="#3178c6"/>
+    <text x="14" y="0" class="lang">TypeScript <tspan class="pct">24.3%</tspan></text>
+  </g>
+  <g transform="translate(218, 110)">
+    <circle cx="4" cy="-4" r="4" fill="#7355dd"/>
+    <text x="14" y="0" class="lang">C# <tspan class="pct">9.8%</tspan></text>
+  </g>
+  <g transform="translate(20, 138)">
+    <circle cx="4" cy="-4" r="4" fill="#663399"/>
+    <text x="14" y="0" class="lang">CSS <tspan class="pct">6.7%</tspan></text>
+  </g>
+  <g transform="translate(218, 138)">
+    <circle cx="4" cy="-4" r="4" fill="#3572A5"/>
+    <text x="14" y="0" class="lang">Python <tspan class="pct">2.7%</tspan></text>
+  </g>
+</svg>
